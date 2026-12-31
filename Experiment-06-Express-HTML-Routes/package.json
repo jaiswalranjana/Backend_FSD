@@ -1,0 +1,16 @@
+{
+  "name": "experiment-06-express-html-routes",
+  "version": "1.0.0",
+  "description": "FSD Workshop-I Experiment 6: Express server serving separate HTML files using the fs module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-routes.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "keywords": ["nodejs", "express", "html", "fs", "routing", "fsd"],
+  "author": "Ranjana Jaiswal",
+  "license": "ISC"
+}
