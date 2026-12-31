@@ -1,0 +1,3 @@
+Welcome to FSD Workshop-I (Course Code: 25VA351).
+This sample file is read by Experiment 2 to demonstrate the Node.js fs module.
+Topics covered: Create, Read, Update/Append, Rename, and Delete operations.
