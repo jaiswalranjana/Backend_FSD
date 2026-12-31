@@ -1,0 +1,13 @@
+{
+  "name": "experiment-02-file-system",
+  "version": "1.0.0",
+  "description": "FSD Workshop-I Experiment 2: Synchronous and Asynchronous File System CRUD operations using Node.js fs module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "sync": "node sync-operations.js"
+  },
+  "keywords": ["nodejs", "fs", "file-system", "crud", "fsd"],
+  "author": "Ranjana Jaiswal",
+  "license": "ISC"
+}
