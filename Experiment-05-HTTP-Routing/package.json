@@ -1,0 +1,13 @@
+{
+  "name": "experiment-05-http-routing",
+  "version": "1.0.0",
+  "description": "FSD Workshop-I Experiment 5: Manual HTTP routing for GET, POST, PUT, and DELETE in Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-routes.js"
+  },
+  "keywords": ["nodejs", "http", "routing", "rest", "json", "fsd"],
+  "author": "Ranjana Jaiswal",
+  "license": "ISC"
+}
