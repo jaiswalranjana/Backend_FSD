@@ -1,0 +1,34 @@
+# Render Blueprint for Experiment 12: Student Management System
+# Set MONGODB_URI, CORS_ORIGIN, and VITE_API_BASE_URL in the Render dashboard.
+# Never commit real database credentials here.
+
+services:
+  - type: web
+    name: sms-backend-api
+    runtime: docker
+    rootDir: Experiment-12-Student-Management-System/backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5000
+      - key: MONGODB_URI
+        sync: false
+      - key: CORS_ORIGIN
+        sync: false
+
+  - type: web
+    name: sms-frontend-ui
+    runtime: static
+    rootDir: Experiment-12-Student-Management-System/frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_BASE_URL
+        sync: false
