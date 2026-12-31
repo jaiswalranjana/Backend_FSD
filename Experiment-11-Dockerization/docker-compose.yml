@@ -1,0 +1,41 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: exp11-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    networks:
+      - fsd-net
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: exp11-student-api
+    restart: unless-stopped
+    depends_on:
+      mongo:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      PORT: 5002
+      MONGODB_URI: mongodb://mongo:27017/studentDB_docker
+    ports:
+      - "5002:5002"
+    networks:
+      - fsd-net
+
+volumes:
+  mongo_data:
+
+networks:
+  fsd-net:
+    driver: bridge
