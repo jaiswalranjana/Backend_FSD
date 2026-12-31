@@ -1,0 +1,21 @@
+{
+  "name": "sms-backend",
+  "version": "1.0.0",
+  "description": "Student Management System Backend API (Express + MongoDB + Mongoose)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "test": "node test-api.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^9.0.0",
+    "morgan": "^1.10.0"
+  },
+  "keywords": ["sms", "express", "mongodb", "mongoose", "rest-api", "fsd"],
+  "author": "Ranjana Jaiswal",
+  "license": "ISC"
+}
