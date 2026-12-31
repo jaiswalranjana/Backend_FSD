@@ -1,0 +1,22 @@
+{
+  "name": "experiment-07-mongodb-setup",
+  "version": "1.0.0",
+  "description": "FSD Workshop-I Experiment 7: MongoDB connection, studentDB database creation, and students collection setup",
+  "main": "database-setup.js",
+  "scripts": {
+    "start": "node database-setup.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "mongodb": "^8.0.0"
+  },
+  "keywords": [
+    "nodejs",
+    "mongodb",
+    "database",
+    "studentdb",
+    "fsd"
+  ],
+  "author": "Ranjana Jaiswal",
+  "license": "ISC"
+}
