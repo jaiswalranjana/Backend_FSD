@@ -1,0 +1,57 @@
+{
+  "info": {
+    "name": "Experiment 12 - Student Management System API",
+    "description": "Postman collection for testing the full-stack SMS backend REST API.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5000/api" },
+    { "key": "studentId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "API Health",
+      "request": { "method": "GET", "url": "{{baseUrl}}/health" }
+    },
+    {
+      "name": "Student Stats",
+      "request": { "method": "GET", "url": "{{baseUrl}}/students/stats" }
+    },
+    {
+      "name": "List Students",
+      "request": { "method": "GET", "url": "{{baseUrl}}/students?sort=newest" }
+    },
+    {
+      "name": "Search Students",
+      "request": { "method": "GET", "url": "{{baseUrl}}/students?search=Ranjana&branch=CSE" }
+    },
+    {
+      "name": "Add Student",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Rohan Kulkarni\",\n  \"rollNumber\": \"25CS201\",\n  \"email\": \"rohan@campus.edu\",\n  \"age\": 21,\n  \"branch\": \"CSE\",\n  \"semester\": 3,\n  \"phone\": \"9876543299\"\n}"
+        },
+        "url": "{{baseUrl}}/students"
+      }
+    },
+    {
+      "name": "Update Student",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"semester\": 4,\n  \"branch\": \"AIML\"\n}"
+        },
+        "url": "{{baseUrl}}/students/{{studentId}}"
+      }
+    },
+    {
+      "name": "Delete Student",
+      "request": { "method": "DELETE", "url": "{{baseUrl}}/students/{{studentId}}" }
+    }
+  ]
+}
