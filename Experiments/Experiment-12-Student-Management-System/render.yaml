@@ -6,7 +6,7 @@ services:
   - type: web
     name: sms-backend-api
     runtime: docker
-    rootDir: Experiment-12-Student-Management-System/backend
+    rootDir: Experiments/Experiment-12-Student-Management-System/backend
     dockerfilePath: ./Dockerfile
     healthCheckPath: /api/health
     envVars:
@@ -22,7 +22,7 @@ services:
   - type: web
     name: sms-frontend-ui
     runtime: static
-    rootDir: Experiment-12-Student-Management-System/frontend
+    rootDir: Experiments/Experiment-12-Student-Management-System/frontend
     buildCommand: npm ci && npm run build
     staticPublishPath: ./dist
     routes:

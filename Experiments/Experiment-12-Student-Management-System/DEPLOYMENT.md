@@ -14,7 +14,7 @@
 
 1. Sign in to [Render](https://render.com) and click **New → Blueprint**.
 2. Connect repository `https://github.com/jaiswalranjana/Backend_FSD` on branch `main`.
-3. Render detects `Experiment-12-Student-Management-System/render.yaml` and creates:
+3. Render detects `Experiments/Experiment-12-Student-Management-System/render.yaml` and creates:
    - `sms-backend-api` (Docker Web Service, port `5000`, health check `/api/health`)
    - `sms-frontend-ui` (Static Site publishing `frontend/dist`)
 4. Configure environment variables in the Render dashboard:

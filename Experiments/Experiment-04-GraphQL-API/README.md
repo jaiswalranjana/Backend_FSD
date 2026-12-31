@@ -35,7 +35,7 @@ Experiment-04-GraphQL-API/
 ## Installation Instructions
 
 ```bash
-cd Experiment-04-GraphQL-API
+cd Experiments/Experiment-04-GraphQL-API
 npm install
 ```
 

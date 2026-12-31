@@ -30,7 +30,7 @@ Experiment-06-Express-HTML-Routes/
 ## Installation Instructions
 
 ```bash
-cd Experiment-06-Express-HTML-Routes
+cd Experiments/Experiment-06-Express-HTML-Routes
 npm install
 ```
 

@@ -45,5 +45,5 @@ data/db/
 docker-compose.override.yml
 
 # Temporary test files created at runtime
-Experiment-02-File-System/temp-*
-Experiment-02-File-System/demo-*
+Experiments/Experiment-02-File-System/temp-*
+Experiments/Experiment-02-File-System/demo-*

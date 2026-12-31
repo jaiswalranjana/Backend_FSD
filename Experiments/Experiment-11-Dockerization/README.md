@@ -36,7 +36,7 @@ Experiment-11-Dockerization/
 ## Installation & Execution (With Docker)
 
 ```bash
-cd Experiment-11-Dockerization
+cd Experiments/Experiment-11-Dockerization
 
 # Build and start MongoDB + Node.js API containers
 docker compose up --build
@@ -70,7 +70,7 @@ docker run --rm -p 5002:5002 \
 ## Running Without Docker (Local Node.js)
 
 ```bash
-cd Experiment-11-Dockerization
+cd Experiments/Experiment-11-Dockerization
 npm install
 cp .env.example .env
 npm start

@@ -12,18 +12,18 @@ Complete practical work repository for **B.Tech Semester III — Full Stack Deve
 
 | Exp. | Title | Folder & Documentation | Key Concepts / Stack |
 |------|-------|------------------------|----------------------|
-| **01** | Node.js Events & Event Loop | [`Experiment-01-Node-Events/`](./Experiment-01-Node-Events/README.md) | Custom `EventEmitter`, DOM-like simulation, `nextTick`, `Promise`, `setTimeout`, `setImmediate` |
-| **02** | File System Operations | [`Experiment-02-File-System/`](./Experiment-02-File-System/README.md) | Async (`fs/promises`) & Sync (`fs.*Sync`) Create, Read, Append, Rename, Stat, Delete |
-| **03** | Basic HTTP Server | [`Experiment-03-HTTP-Server/`](./Experiment-03-HTTP-Server/README.md) | `http.createServer()`, `Hello World`, custom headers, status codes (`200`, `204`, `404`, `405`) |
-| **04** | GraphQL API | [`Experiment-04-GraphQL-API/`](./Experiment-04-GraphQL-API/README.md) | Express, `graphql`, `graphql-http`, schema, queries, mutations, built-in explorer |
-| **05** | HTTP Routing | [`Experiment-05-HTTP-Routing/`](./Experiment-05-HTTP-Routing/README.md) | Pure Node.js `GET`, `POST`, `PUT`, `DELETE`, JSON parsing, validation, error handling |
-| **06** | Express HTML Routes | [`Experiment-06-Express-HTML-Routes/`](./Experiment-06-Express-HTML-Routes/README.md) | Express + `fs.readFile()` serving `/`, `/about`, `/contact`, and custom `404.html` |
-| **07** | MongoDB Setup | [`Experiment-07-MongoDB-Setup/`](./Experiment-07-MongoDB-Setup/README.md) | MongoDB driver, `studentDB`, `students` collection with `$jsonSchema` validator & unique index |
-| **08** | MongoDB CRUD Operations | [`Experiment-08-MongoDB-CRUD/`](./Experiment-08-MongoDB-CRUD/README.md) | `insertMany` (5 records), `find` (`$gt: 20`), `updateOne` (`$set`), `deleteOne` |
-| **09** | Student REST API | [`Experiment-09-Student-REST-API/`](./Experiment-09-Student-REST-API/README.md) | Express + Mongoose MVC REST API with validation, filtering & centralized error handling |
-| **10** | GitHub Submission | [`Experiment-10-GitHub-Submission/`](./Experiment-10-GitHub-Submission/README.md) | Clean structure, `.gitignore`, documentation, security hygiene & submission checklist |
-| **11** | Dockerization | [`Experiment-11-Dockerization/`](./Experiment-11-Dockerization/README.md) | `Dockerfile` (`node:22-alpine`, non-root), `.dockerignore`, `docker-compose.yml` (`app` + `mongo`) |
-| **12** | Student Management System (SMS) | [`Experiment-12-Student-Management-System/`](./Experiment-12-Student-Management-System/README.md) | Full-stack React 19 + Vite + Express + MongoDB + Docker Compose + Render Blueprint (`render.yaml`) |
+| **01** | Node.js Events & Event Loop | [`Experiments/Experiment-01-Node-Events/`](./Experiments/Experiment-01-Node-Events/README.md) | Custom `EventEmitter`, DOM-like simulation, `nextTick`, `Promise`, `setTimeout`, `setImmediate` |
+| **02** | File System Operations | [`Experiments/Experiment-02-File-System/`](./Experiments/Experiment-02-File-System/README.md) | Async (`fs/promises`) & Sync (`fs.*Sync`) Create, Read, Append, Rename, Stat, Delete |
+| **03** | Basic HTTP Server | [`Experiments/Experiment-03-HTTP-Server/`](./Experiments/Experiment-03-HTTP-Server/README.md) | `http.createServer()`, `Hello World`, custom headers, status codes (`200`, `204`, `404`, `405`) |
+| **04** | GraphQL API | [`Experiments/Experiment-04-GraphQL-API/`](./Experiments/Experiment-04-GraphQL-API/README.md) | Express, `graphql`, `graphql-http`, schema, queries, mutations, built-in explorer |
+| **05** | HTTP Routing | [`Experiments/Experiment-05-HTTP-Routing/`](./Experiments/Experiment-05-HTTP-Routing/README.md) | Pure Node.js `GET`, `POST`, `PUT`, `DELETE`, JSON parsing, validation, error handling |
+| **06** | Express HTML Routes | [`Experiments/Experiment-06-Express-HTML-Routes/`](./Experiments/Experiment-06-Express-HTML-Routes/README.md) | Express + `fs.readFile()` serving `/`, `/about`, `/contact`, and custom `404.html` |
+| **07** | MongoDB Setup | [`Experiments/Experiment-07-MongoDB-Setup/`](./Experiments/Experiment-07-MongoDB-Setup/README.md) | MongoDB driver, `studentDB`, `students` collection with `$jsonSchema` validator & unique index |
+| **08** | MongoDB CRUD Operations | [`Experiments/Experiment-08-MongoDB-CRUD/`](./Experiments/Experiment-08-MongoDB-CRUD/README.md) | `insertMany` (5 records), `find` (`$gt: 20`), `updateOne` (`$set`), `deleteOne` |
+| **09** | Student REST API | [`Experiments/Experiment-09-Student-REST-API/`](./Experiments/Experiment-09-Student-REST-API/README.md) | Express + Mongoose MVC REST API with validation, filtering & centralized error handling |
+| **10** | GitHub Submission | [`Experiments/Experiment-10-GitHub-Submission/`](./Experiments/Experiment-10-GitHub-Submission/README.md) | Clean structure, `.gitignore`, documentation, security hygiene & submission checklist |
+| **11** | Dockerization | [`Experiments/Experiment-11-Dockerization/`](./Experiments/Experiment-11-Dockerization/README.md) | `Dockerfile` (`node:22-alpine`, non-root), `.dockerignore`, `docker-compose.yml` (`app` + `mongo`) |
+| **12** | Student Management System (SMS) | [`Experiments/Experiment-12-Student-Management-System/`](./Experiments/Experiment-12-Student-Management-System/README.md) | Full-stack React 19 + Vite + Express + MongoDB + Docker Compose + Render Blueprint (`render.yaml`) |
 
 > **Preserved Coursework:** Existing repository directories (`Assignment/`, `ClassWork/`, and `TEST/`) from earlier Semester III sessions are preserved intact alongside the 12 structured experiments.
 
@@ -58,7 +58,7 @@ git clone https://github.com/jaiswalranjana/Backend_FSD.git
 cd Backend_FSD
 
 # Experiments 01, 02, 03, 05 (zero external dependencies)
-cd Experiment-01-Node-Events && npm start
+cd Experiments/Experiment-01-Node-Events && npm start
 cd ../Experiment-02-File-System && npm start
 cd ../Experiment-03-HTTP-Server && npm test
 cd ../Experiment-05-HTTP-Routing && npm test
@@ -75,7 +75,7 @@ cd ../Experiment-09-Student-REST-API && npm install && npm test
 # Experiment 12: Full-Stack Student Management System
 cd ../Experiment-12-Student-Management-System/backend && npm install && npm run seed && npm start
 # In a second terminal:
-cd Experiment-12-Student-Management-System/frontend && npm install && npm run dev
+cd Experiments/Experiment-12-Student-Management-System/frontend && npm install && npm run dev
 ```
 
 Refer to each experiment's `README.md` for detailed environment setup (`.env.example`), API examples, expected outputs, and troubleshooting.

@@ -27,7 +27,7 @@ Experiment-01-Node-Events/
 No external npm packages are required. From this folder:
 
 ```bash
-cd Experiment-01-Node-Events
+cd Experiments/Experiment-01-Node-Events
 ```
 
 ## Execution Commands

@@ -31,7 +31,7 @@ Experiment-02-File-System/
 No external dependencies are required.
 
 ```bash
-cd Experiment-02-File-System
+cd Experiments/Experiment-02-File-System
 ```
 
 ## Execution Commands

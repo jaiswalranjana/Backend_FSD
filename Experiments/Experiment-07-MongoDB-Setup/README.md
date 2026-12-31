@@ -26,7 +26,7 @@ Experiment-07-MongoDB-Setup/
 ## Installation Instructions
 
 ```bash
-cd Experiment-07-MongoDB-Setup
+cd Experiments/Experiment-07-MongoDB-Setup
 npm install
 cp .env.example .env   # On Windows PowerShell: Copy-Item .env.example .env
 ```

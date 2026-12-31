@@ -31,7 +31,7 @@ Experiment-08-MongoDB-CRUD/
 ## Installation Instructions
 
 ```bash
-cd Experiment-08-MongoDB-CRUD
+cd Experiments/Experiment-08-MongoDB-CRUD
 npm install
 cp .env.example .env   # On Windows PowerShell: Copy-Item .env.example .env
 ```

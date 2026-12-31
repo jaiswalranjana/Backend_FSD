@@ -80,7 +80,7 @@ Experiment-12-Student-Management-System/
 ### 1. Start Backend
 
 ```bash
-cd Experiment-12-Student-Management-System/backend
+cd Experiments/Experiment-12-Student-Management-System/backend
 npm install
 cp .env.example .env   # Windows PowerShell: Copy-Item .env.example .env
 npm run seed           # Seeds 5 sample students into smsDB.students
@@ -90,7 +90,7 @@ npm start              # Starts API on http://localhost:5000
 ### 2. Start Frontend (in a second terminal)
 
 ```bash
-cd Experiment-12-Student-Management-System/frontend
+cd Experiments/Experiment-12-Student-Management-System/frontend
 npm install
 cp .env.example .env   # Windows PowerShell: Copy-Item .env.example .env
 npm run dev            # Opens UI on http://localhost:5173
@@ -99,14 +99,14 @@ npm run dev            # Opens UI on http://localhost:5173
 ### 3. Run Automated Backend Tests
 
 ```bash
-cd Experiment-12-Student-Management-System/backend
+cd Experiments/Experiment-12-Student-Management-System/backend
 npm test
 ```
 
 ## Docker Compose Execution
 
 ```bash
-cd Experiment-12-Student-Management-System
+cd Experiments/Experiment-12-Student-Management-System
 docker compose up --build -d
 ```
 
@@ -119,7 +119,7 @@ docker compose up --build -d
 1. Push this repository (`Backend_FSD`) to GitHub.
 2. Create a free MongoDB Atlas cluster and copy your connection string (`MONGODB_URI`).
 3. In Render, choose **New → Blueprint** and select `https://github.com/jaiswalranjana/Backend_FSD`.
-4. Render reads `Experiment-12-Student-Management-System/render.yaml` and provisions:
+4. Render reads `Experiments/Experiment-12-Student-Management-System/render.yaml` and provisions:
    - **`sms-backend-api`** (Docker Web Service)
    - **`sms-frontend-ui`** (Static Site built via `npm ci && npm run build`)
 5. Set the following secret/environment variables in Render (never commit real values):

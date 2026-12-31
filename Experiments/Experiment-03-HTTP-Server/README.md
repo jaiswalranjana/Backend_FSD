@@ -28,7 +28,7 @@ Experiment-03-HTTP-Server/
 No external dependencies are required.
 
 ```bash
-cd Experiment-03-HTTP-Server
+cd Experiments/Experiment-03-HTTP-Server
 ```
 
 ## Execution Commands

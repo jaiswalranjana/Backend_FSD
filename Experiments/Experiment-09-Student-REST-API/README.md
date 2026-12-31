@@ -40,7 +40,7 @@ Experiment-09-Student-REST-API/
 ## Installation Instructions
 
 ```bash
-cd Experiment-09-Student-REST-API
+cd Experiments/Experiment-09-Student-REST-API
 npm install
 cp .env.example .env   # On Windows PowerShell: Copy-Item .env.example .env
 ```

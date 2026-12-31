@@ -28,7 +28,7 @@ Experiment-05-HTTP-Routing/
 No external dependencies are required.
 
 ```bash
-cd Experiment-05-HTTP-Routing
+cd Experiments/Experiment-05-HTTP-Routing
 ```
 
 ## Execution Commands
