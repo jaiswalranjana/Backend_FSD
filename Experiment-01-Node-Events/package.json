@@ -1,0 +1,15 @@
+{
+  "name": "experiment-01-node-events",
+  "version": "1.0.0",
+  "description": "FSD Workshop-I Experiment 1: Custom EventEmitter, DOM-like event simulation, and Node.js event loop visualization",
+  "main": "custom-event-emitter.js",
+  "scripts": {
+    "emitter": "node custom-event-emitter.js",
+    "dom": "node dom-event-simulation.js",
+    "loop": "node event-loop-visualization.js",
+    "start": "node custom-event-emitter.js && node dom-event-simulation.js && node event-loop-visualization.js"
+  },
+  "keywords": ["nodejs", "events", "eventemitter", "event-loop", "fsd"],
+  "author": "Ranjana Jaiswal",
+  "license": "ISC"
+}
