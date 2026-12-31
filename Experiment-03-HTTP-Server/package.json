@@ -1,0 +1,13 @@
+{
+  "name": "experiment-03-http-server",
+  "version": "1.0.0",
+  "description": "FSD Workshop-I Experiment 3: Basic HTTP server using Node.js http.createServer() with status codes and headers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-server.js"
+  },
+  "keywords": ["nodejs", "http", "server", "headers", "fsd"],
+  "author": "Ranjana Jaiswal",
+  "license": "ISC"
+}
