@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Experiment 06 - Express HTML Routes</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">FSD Workshop-I &middot; Experiment 06</div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about" class="active">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <span class="badge">Route: GET /about</span>
+    <h1>About This Experiment</h1>
+    <p>
+      Experiment 06 demonstrates how an Express.js web server can map URL paths
+      to dedicated HTML files stored on disk and deliver them using the built-in
+      <code>fs</code> module.
+    </p>
+    <ul>
+      <li><strong>Framework:</strong> Express.js</li>
+      <li><strong>Core Modules:</strong> <code>fs</code> and <code>path</code></li>
+      <li><strong>Status Handling:</strong> <code>200 OK</code> for valid routes, <code>404 Not Found</code> for unknown pages, <code>500</code> on read errors</li>
+    </ul>
+  </main>
+
+  <footer>B.Tech Semester III &middot; FSD Workshop-I (25VA351)</footer>
+</body>
+</html>
