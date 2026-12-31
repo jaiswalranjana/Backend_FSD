@@ -1,0 +1,17 @@
+{
+  "name": "experiment-11-dockerization",
+  "version": "1.0.0",
+  "description": "FSD Workshop-I Experiment 11: Dockerized Node.js + Express + MongoDB Student API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^9.0.0"
+  },
+  "keywords": ["nodejs", "docker", "docker-compose", "mongodb", "express", "fsd"],
+  "author": "Ranjana Jaiswal",
+  "license": "ISC"
+}
